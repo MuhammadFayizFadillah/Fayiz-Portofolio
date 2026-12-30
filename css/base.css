@@ -1,0 +1,79 @@
+/* base.css
+   Dasar: variabel warna dan font, reset, dan menu atas (header). */
+
+:root {
+  --olive: #2D3126;
+  --olive2: #383D30;
+  --lime: #CBF902;
+  --paper: #F4F3F1;
+  --grey: #7F8177;
+  --display: 'Big Shoulders Display','Impact','Arial Narrow',sans-serif;
+  --body: 'Figtree','Segoe UI',system-ui,sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 68px;
+}
+
+body {
+  background: var(--olive);
+  color: var(--paper);
+  font-family: var(--body);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--lime);
+  outline-offset: 3px;
+}
+
+.wrap {
+  width: min(1200px,100% - 2.5rem);
+  margin-inline: auto;
+}
+
+
+/* header */
+header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 20;
+  background: rgba(45,49,38,.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(244,243,241,.12);
+  color: var(--paper);
+}
+
+header .wrap {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 68px;
+}
+
+nav {
+  display: flex;
+  gap: 1.6rem;
+  font-weight: 500;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}

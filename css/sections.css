@@ -1,0 +1,225 @@
+/* sections.css
+   Bagian halaman: tentang saya, grid proyek, daftar pengalaman, dan footer. */
+
+/* sections */
+section {
+  padding: 6.5rem 0;
+}
+
+.statement {
+  font-family: var(--display);
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: clamp(2.4rem,7.2vw,6rem);
+  line-height: .98;
+  max-width: 18ch;
+}
+
+.statement em {
+  font-style: normal;
+  color: var(--lime);
+}
+
+.about p {
+  max-width: 36rem;
+  margin-top: 2rem;
+  color: #D9D8D3;
+}
+
+.campus {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.campus:not(:has(figure)) {
+  grid-template-columns: 1fr;
+}
+
+.campus figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  border-radius: 28px;
+}
+
+.campus figure:hover img {
+  filter: none;
+}
+
+.campus figcaption {
+  margin-top: .8rem;
+  color: var(--grey);
+  font-size: .95rem;
+}
+
+.shot {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 18px;
+  border: 2px solid var(--olive);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  margin-top: 2rem;
+}
+
+.chips li {
+  list-style: none;
+  border: 1.5px solid var(--grey);
+  border-radius: 999px;
+  padding: .35rem 1.1rem;
+  font-weight: 500;
+}
+
+h2 {
+  font-family: var(--display);
+  font-weight: 900;
+  text-transform: uppercase;
+  font-size: clamp(2.6rem,8vw,6rem);
+  line-height: .9;
+  margin-bottom: 2.4rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 1rem;
+}
+
+.card {
+  border-radius: 28px;
+  padding: 2rem;
+  min-height: 340px;
+  display: flex;
+  flex-direction: column;
+  gap: .8rem;
+  background: var(--olive2);
+  transition: transform .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card h3 {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(2.2rem,4vw,3.4rem);
+  line-height: .95;
+  text-transform: uppercase;
+}
+
+.card.big {
+  grid-column: span 2;
+  background: var(--lime);
+  color: var(--olive);
+}
+
+.card.paper {
+  background: var(--paper);
+  color: var(--olive);
+}
+
+.card.paper strong {
+  font-family: var(--display);
+  font-size: 6rem;
+  line-height: .9;
+}
+
+.card.empty {
+  background: transparent;
+  border: 2px dashed var(--grey);
+  color: var(--grey);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: auto;
+}
+
+.tags li {
+  list-style: none;
+  border: 1.5px solid currentColor;
+  border-radius: 999px;
+  padding: .1rem .8rem;
+  font-size: .9rem;
+}
+
+.rows {
+  border-top: 1px solid var(--grey);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 8rem 1.4fr 1fr;
+  gap: 1rem;
+  padding: 1.6rem 1rem;
+  border-bottom: 1px solid var(--grey);
+  align-items: baseline;
+  transition: background .25s,color .25s;
+}
+
+.row:hover {
+  background: var(--lime);
+  color: var(--olive);
+}
+
+.row h3 {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(1.8rem,3.6vw,2.8rem);
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.row p {
+  color: inherit;
+  opacity: .8;
+}
+
+
+/* footer */
+footer {
+  background: var(--lime);
+  color: var(--olive);
+  padding: 6rem 0 2rem;
+}
+
+footer h2 {
+  font-size: clamp(4rem,17vw,15rem);
+  line-height: .8;
+  margin-bottom: 2rem;
+}
+
+.mail {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(1.6rem,5vw,3.4rem);
+  text-decoration: none;
+  border-bottom: 4px solid var(--olive);
+  word-break: break-all;
+}
+
+.links {
+  display: flex;
+  gap: 1.6rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+  font-weight: 700;
+}
+
+.copy {
+  margin-top: 4rem;
+  font-size: .95rem;
+}
